@@ -88,7 +88,7 @@
 
   /* PROFILE BANNER */
   .profile-banner-band{padding:20px 0 0; background:var(--bg);}
-  .profile-banner-band img{width:100%; height:auto; border:1px solid var(--line); border-radius:14px;}
+  .profile-banner{position:relative;margin:0}.profile-banner img{width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.profile-banner-copy{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
   /* BUTTONS */
   .btn{
@@ -252,7 +252,7 @@
     }
     .navlinks.open{display:flex;}
   }
-  @media(max-width:640px){
+  @media(max-width:640px){.profile-banner-band{padding-bottom:18px}.profile-banner-copy{position:static;width:auto;height:auto;margin:12px 0 0;padding:18px 20px;overflow:visible;clip:auto;white-space:normal;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text)}.profile-banner-copy h2{font-size:22px;line-height:1.2;letter-spacing:.01em}.profile-banner-copy .banner-role{margin-top:4px;color:var(--accent-strong);font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.04em}.profile-banner-copy blockquote{margin-top:14px;color:var(--text);font-size:15px;line-height:1.55}.profile-banner-copy cite{display:block;margin-top:5px;color:var(--muted);font-size:13px;font-style:normal}.profile-banner-copy .banner-socials{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;color:var(--muted);font-size:14px}.profile-banner-copy .banner-socials b{color:var(--accent-strong);font-weight:600}
     section{padding:64px 0;}
     .hero{padding:48px 0 56px;}
     .snap-grid{grid-template-columns:repeat(2,1fr); row-gap:22px;}
@@ -317,7 +317,7 @@
 
 <div class="profile-banner-band">
   <div class="wrap">
-    <img src="images/profile-banner.jpg" alt="Elijah Senabulya profile banner featuring his name and portrait" width="1080" height="360" fetchpriority="high">
+    <figure class="profile-banner"><img src="images/profile-banner.jpg" alt="" width="1080" height="360" fetchpriority="high"><figcaption class="profile-banner-copy"><h2>ELIJAH SENABULYA</h2><p class="banner-role">SOFTWARE ENGINEER</p><blockquote>“A little learning is a dangerous thing; Drink deep, or taste not the Pierian spring.”<cite>— Alexander Pope (1711)</cite></blockquote><p class="banner-socials"><span><b>LinkedIn:</b> Elijah Senabulya</span><span><b>GitHub:</b> S-elijah</span></p></figcaption></figure>
   </div>
 </div>
 
